@@ -1,13 +1,69 @@
 {
-  "updated": "2026-12-07T15:59:14.515141+00:00",
-  "count": 25,
+  "updated": "2026-12-08T04:56:08.436814+00:00",
+  "count": 37,
   "proxies": [
+    {
+      "server": "ivy.kelpmoor.xyz",
+      "port": "8443",
+      "secret": "ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275",
+      "https_link": "https://t.me/proxy?server=ivy.kelpmoor.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275",
+      "tg_link": "tg://proxy?server=ivy.kelpmoor.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa95452786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "thundertopaz.ashwren.xyz",
+      "port": "443",
+      "secret": "ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275",
+      "https_link": "https://t.me/proxy?server=thundertopaz.ashwren.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275",
+      "tg_link": "tg://proxy?server=thundertopaz.ashwren.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275"
+    },
     {
       "server": "playline.tvoyasvoboda.help",
       "port": "443",
       "secret": "ee616cf892574b078aab3f73e63b8b7df4786170692e6f7a6f6e2e7275",
       "https_link": "https://t.me/proxy?server=playline.tvoyasvoboda.help&port=443&secret=ee616cf892574b078aab3f73e63b8b7df4786170692e6f7a6f6e2e7275",
       "tg_link": "tg://proxy?server=playline.tvoyasvoboda.help&port=443&secret=ee616cf892574b078aab3f73e63b8b7df4786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "mistswan.heronglade.space",
+      "port": "443",
+      "secret": "ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
+      "https_link": "https://t.me/proxy?server=mistswan.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
+      "tg_link": "tg://proxy?server=mistswan.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "onyx.heronglade.space",
+      "port": "8443",
+      "secret": "ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
+      "https_link": "https://t.me/proxy?server=onyx.heronglade.space&port=8443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
+      "tg_link": "tg://proxy?server=onyx.heronglade.space&port=8443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275"
+    },
+    {
+      "server": "valenki.kemerovo.online",
+      "port": "443",
+      "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "https_link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "tg_link": "tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
+    },
+    {
+      "server": "parts.kemerovo.online",
+      "port": "443",
+      "secret": "ee1111222233334444555566667777888874342e6d79726b612e6469676974616c",
+      "https_link": "https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c",
+      "tg_link": "tg://proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
+    },
+    {
+      "server": "bambooivy.heronglade.space",
+      "port": "443",
+      "secret": "ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
+      "https_link": "https://t.me/proxy?server=bambooivy.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
+      "tg_link": "tg://proxy?server=bambooivy.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "river.heronglade.space",
+      "port": "8443",
+      "secret": "ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
+      "https_link": "https://t.me/proxy?server=river.heronglade.space&port=8443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275",
+      "tg_link": "tg://proxy?server=river.heronglade.space&port=8443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275"
     },
     {
       "server": "kvas.kemerovo.online",
@@ -38,13 +94,6 @@
       "tg_link": "tg://proxy?server=birch.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275"
     },
     {
-      "server": "valenki.kemerovo.online",
-      "port": "443",
-      "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-      "https_link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-      "tg_link": "tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
-    },
-    {
       "server": "barsik.subaru-volga.com",
       "port": "443",
       "secret": "ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
@@ -64,13 +113,6 @@
       "secret": "ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
       "https_link": "https://t.me/proxy?server=gardengrove.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275",
       "tg_link": "tg://proxy?server=gardengrove.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275"
-    },
-    {
-      "server": "parts.kemerovo.online",
-      "port": "443",
-      "secret": "ee1111222233334444555566667777888874342e6d79726b612e6469676974616c",
-      "https_link": "https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c",
-      "tg_link": "tg://proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
     },
     {
       "server": "static.antenna-mzt.live",
@@ -122,60 +164,102 @@
       "tg_link": "tg://proxy?server=lemon.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275"
     },
     {
-      "server": "spring.ashwren.xyz",
-      "port": "8443",
-      "secret": "eefd7fd1e8f728bad75c6c2cbf71854a526f7a6f6e2e7275",
-      "https_link": "https://t.me/proxy?server=spring.ashwren.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a526f7a6f6e2e7275",
-      "tg_link": "tg://proxy?server=spring.ashwren.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a526f7a6f6e2e7275"
+      "server": "iran.ir.rotinwest.com",
+      "port": "8770",
+      "secret": "10400103324995b07c030386e886e7f1",
+      "https_link": "https://t.me/proxy?server=iran.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1",
+      "tg_link": "tg://proxy?server=iran.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1"
     },
     {
-      "server": "wave.kelpmoor.xyz",
+      "server": "5.34.181.123",
       "port": "443",
-      "secret": "eefd7fd1e8f728bad75c6c2cbf71854a52786170692e6f7a6f6e2e7275",
-      "https_link": "https://t.me/proxy?server=wave.kelpmoor.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52786170692e6f7a6f6e2e7275",
-      "tg_link": "tg://proxy?server=wave.kelpmoor.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52786170692e6f7a6f6e2e7275"
+      "secret": "ee2768df4356cae0044cde30ec33928cfa7777772e676f6f676c652e636f6d",
+      "https_link": "https://t.me/proxy?server=5.34.181.123&port=443&secret=ee2768df4356cae0044cde30ec33928cfa7777772e676f6f676c652e636f6d",
+      "tg_link": "tg://proxy?server=5.34.181.123&port=443&secret=ee2768df4356cae0044cde30ec33928cfa7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "prairieplum.heronglade.space",
-      "port": "443",
-      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
-      "https_link": "https://t.me/proxy?server=prairieplum.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
-      "tg_link": "tg://proxy?server=prairieplum.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275"
+      "server": "140.233.177.242",
+      "port": "2096",
+      "secret": "ee85c237bbb675b459728bf63d1063c3e973332e616d617a6f6e6177732e636f6d",
+      "https_link": "https://t.me/proxy?server=140.233.177.242&port=2096&secret=ee85c237bbb675b459728bf63d1063c3e973332e616d617a6f6e6177732e636f6d",
+      "tg_link": "tg://proxy?server=140.233.177.242&port=2096&secret=ee85c237bbb675b459728bf63d1063c3e973332e616d617a6f6e6177732e636f6d"
     },
     {
-      "server": "sierralunar.heronglade.space",
+      "server": "95.135.125.216",
+      "port": "6",
+      "secret": "dd1dab187b807c92e27db40492e329403a",
+      "https_link": "https://t.me/proxy?server=95.135.125.216&port=6&secret=dd1dab187b807c92e27db40492e329403a",
+      "tg_link": "tg://proxy?server=95.135.125.216&port=6&secret=dd1dab187b807c92e27db40492e329403a"
+    },
+    {
+      "server": "91.132.162.15",
+      "port": "3256",
+      "secret": "1b0e31656f978c008270b53db3c92521",
+      "https_link": "https://t.me/proxy?server=91.132.162.15&port=3256&secret=1b0e31656f978c008270b53db3c92521",
+      "tg_link": "tg://proxy?server=91.132.162.15&port=3256&secret=1b0e31656f978c008270b53db3c92521"
+    },
+    {
+      "server": "ok.solzairanbad.ir",
+      "port": "1234",
+      "secret": "7hYDAQIAAQAB_AMDhuJMOt1vay5zb2x6YWlyYW5iYWQuaXI",
+      "https_link": "https://t.me/proxy?server=ok.solzairanbad.ir&port=1234&secret=7hYDAQIAAQAB_AMDhuJMOt1vay5zb2x6YWlyYW5iYWQuaXI",
+      "tg_link": "tg://proxy?server=ok.solzairanbad.ir&port=1234&secret=7hYDAQIAAQAB_AMDhuJMOt1vay5zb2x6YWlyYW5iYWQuaXI"
+    },
+    {
+      "server": "85.133.196.10",
       "port": "8443",
-      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
-      "https_link": "https://t.me/proxy?server=sierralunar.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
-      "tg_link": "tg://proxy?server=sierralunar.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275"
+      "secret": "EERighJJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
     },
     {
-      "server": "silk.kelpmoor.xyz",
+      "server": "apple.salamcloud.net",
       "port": "443",
-      "secret": "eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275",
-      "https_link": "https://t.me/proxy?server=silk.kelpmoor.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275",
-      "tg_link": "tg://proxy?server=silk.kelpmoor.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275"
+      "secret": "eed4a3eba2048f3cca4da991e0e4707ba3636c6f7564636f6e766572742e636f6d",
+      "https_link": "https://t.me/proxy?server=apple.salamcloud.net&port=443&secret=eed4a3eba2048f3cca4da991e0e4707ba3636c6f7564636f6e766572742e636f6d",
+      "tg_link": "tg://proxy?server=apple.salamcloud.net&port=443&secret=eed4a3eba2048f3cca4da991e0e4707ba3636c6f7564636f6e766572742e636f6d"
     },
     {
-      "server": "covevelvet.sorrelbay.xyz",
+      "server": "www.top-top.co.uk",
       "port": "8443",
-      "secret": "eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275",
-      "https_link": "https://t.me/proxy?server=covevelvet.sorrelbay.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275",
-      "tg_link": "tg://proxy?server=covevelvet.sorrelbay.xyz&port=8443&secret=eefd7fd1e8f728bad75c6c2cbf71854a5262726f777365722e79616e6465782e7275"
+      "secret": "o8E3Ib1m5GQlFJu1jMRlDA",
+      "https_link": "https://t.me/proxy?server=www.top-top.co.uk&port=8443&secret=o8E3Ib1m5GQlFJu1jMRlDA",
+      "tg_link": "tg://proxy?server=www.top-top.co.uk&port=8443&secret=o8E3Ib1m5GQlFJu1jMRlDA"
     },
     {
-      "server": "maple.heronglade.space",
-      "port": "8443",
-      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
-      "https_link": "https://t.me/proxy?server=maple.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275",
-      "tg_link": "tg://proxy?server=maple.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275"
-    },
-    {
-      "server": "prairiesage.heronglade.space",
+      "server": "194.116.236.15",
       "port": "443",
-      "secret": "ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
-      "https_link": "https://t.me/proxy?server=prairiesage.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275",
-      "tg_link": "tg://proxy?server=prairiesage.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275"
+      "secret": "ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "https_link": "https://t.me/proxy?server=194.116.236.15&port=443&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "tg_link": "tg://proxy?server=194.116.236.15&port=443&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d"
+    },
+    {
+      "server": "194.116.236.15",
+      "port": "8443",
+      "secret": "ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "https_link": "https://t.me/proxy?server=194.116.236.15&port=8443&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "tg_link": "tg://proxy?server=194.116.236.15&port=8443&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d"
+    },
+    {
+      "server": "194.116.236.15",
+      "port": "2083",
+      "secret": "ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "https_link": "https://t.me/proxy?server=194.116.236.15&port=2083&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "tg_link": "tg://proxy?server=194.116.236.15&port=2083&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d"
+    },
+    {
+      "server": "194.116.236.15",
+      "port": "2087",
+      "secret": "ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "https_link": "https://t.me/proxy?server=194.116.236.15&port=2087&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "tg_link": "tg://proxy?server=194.116.236.15&port=2087&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d"
+    },
+    {
+      "server": "194.116.236.15",
+      "port": "2096",
+      "secret": "ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "https_link": "https://t.me/proxy?server=194.116.236.15&port=2096&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d",
+      "tg_link": "tg://proxy?server=194.116.236.15&port=2096&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d"
     }
   ]
 }

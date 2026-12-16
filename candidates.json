@@ -1,7 +1,56 @@
 {
-  "updated": "2026-12-16T06:23:51.198226+00:00",
-  "count": 27,
+  "updated": "2026-12-16T17:29:06.538179+00:00",
+  "count": 26,
   "proxies": [
+    {
+      "server": "rabotaetwork.lol",
+      "port": "443",
+      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "https_link": "https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "tg_link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c"
+    },
+    {
+      "server": "fern.sorrelbay.xyz",
+      "port": "8443",
+      "secret": "ee98647a841202bfaad8464ac5e6e03a686f7a6f6e2e7275",
+      "https_link": "https://t.me/proxy?server=fern.sorrelbay.xyz&port=8443&secret=ee98647a841202bfaad8464ac5e6e03a686f7a6f6e2e7275",
+      "tg_link": "tg://proxy?server=fern.sorrelbay.xyz&port=8443&secret=ee98647a841202bfaad8464ac5e6e03a686f7a6f6e2e7275"
+    },
+    {
+      "server": "reef.sorrelbay.xyz",
+      "port": "443",
+      "secret": "ee98647a841202bfaad8464ac5e6e03a68617669746f2e7275",
+      "https_link": "https://t.me/proxy?server=reef.sorrelbay.xyz&port=443&secret=ee98647a841202bfaad8464ac5e6e03a68617669746f2e7275",
+      "tg_link": "tg://proxy?server=reef.sorrelbay.xyz&port=443&secret=ee98647a841202bfaad8464ac5e6e03a68617669746f2e7275"
+    },
+    {
+      "server": "www.tgda.best",
+      "port": "443",
+      "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
+      "https_link": "https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
+      "tg_link": "tg://proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
+    },
+    {
+      "server": "www.zone51.online",
+      "port": "443",
+      "secret": "eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65",
+      "https_link": "https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65",
+      "tg_link": "tg://proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65"
+    },
+    {
+      "server": "willow.sorrelbay.xyz",
+      "port": "443",
+      "secret": "ee98647a841202bfaad8464ac5e6e03a68617669746f2e7275",
+      "https_link": "https://t.me/proxy?server=willow.sorrelbay.xyz&port=443&secret=ee98647a841202bfaad8464ac5e6e03a68617669746f2e7275",
+      "tg_link": "tg://proxy?server=willow.sorrelbay.xyz&port=443&secret=ee98647a841202bfaad8464ac5e6e03a68617669746f2e7275"
+    },
+    {
+      "server": "reef.kelpmoor.xyz",
+      "port": "8443",
+      "secret": "ee98647a841202bfaad8464ac5e6e03a6862726f777365722e79616e6465782e7275",
+      "https_link": "https://t.me/proxy?server=reef.kelpmoor.xyz&port=8443&secret=ee98647a841202bfaad8464ac5e6e03a6862726f777365722e79616e6465782e7275",
+      "tg_link": "tg://proxy?server=reef.kelpmoor.xyz&port=8443&secret=ee98647a841202bfaad8464ac5e6e03a6862726f777365722e79616e6465782e7275"
+    },
     {
       "server": "connect.lero.one",
       "port": "443",
@@ -36,62 +85,6 @@
       "secret": "ee1b0e11d791f52fef78f72775ca3c250b7732622e73696c6b67616c6178792e636c69636b",
       "https_link": "https://t.me/proxy?server=w2b.silkgalaxy.click&port=8443&secret=ee1b0e11d791f52fef78f72775ca3c250b7732622e73696c6b67616c6178792e636c69636b",
       "tg_link": "tg://proxy?server=w2b.silkgalaxy.click&port=8443&secret=ee1b0e11d791f52fef78f72775ca3c250b7732622e73696c6b67616c6178792e636c69636b"
-    },
-    {
-      "server": "rabotaetwork.lol",
-      "port": "443",
-      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "https_link": "https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "tg_link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c"
-    },
-    {
-      "server": "w2s1.wrentrail.cfd",
-      "port": "8443",
-      "secret": "eecaf069ca63b45ad53e55bb6d55b45b56773273312e7772656e747261696c2e636664",
-      "https_link": "https://t.me/proxy?server=w2s1.wrentrail.cfd&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56773273312e7772656e747261696c2e636664",
-      "tg_link": "tg://proxy?server=w2s1.wrentrail.cfd&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56773273312e7772656e747261696c2e636664"
-    },
-    {
-      "server": "w2s2.wrentrail.cfd",
-      "port": "8443",
-      "secret": "eecaf069ca63b45ad53e55bb6d55b45b56773273322e7772656e747261696c2e636664",
-      "https_link": "https://t.me/proxy?server=w2s2.wrentrail.cfd&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56773273322e7772656e747261696c2e636664",
-      "tg_link": "tg://proxy?server=w2s2.wrentrail.cfd&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56773273322e7772656e747261696c2e636664"
-    },
-    {
-      "server": "willow.sorrelbay.xyz",
-      "port": "443",
-      "secret": "eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275",
-      "https_link": "https://t.me/proxy?server=willow.sorrelbay.xyz&port=443&secret=eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275",
-      "tg_link": "tg://proxy?server=willow.sorrelbay.xyz&port=443&secret=eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275"
-    },
-    {
-      "server": "reef.kelpmoor.xyz",
-      "port": "8443",
-      "secret": "eecaf069ca63b45ad53e55bb6d55b45b566f7a6f6e2e7275",
-      "https_link": "https://t.me/proxy?server=reef.kelpmoor.xyz&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b566f7a6f6e2e7275",
-      "tg_link": "tg://proxy?server=reef.kelpmoor.xyz&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b566f7a6f6e2e7275"
-    },
-    {
-      "server": "valenki.kemerovo.online",
-      "port": "443",
-      "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-      "https_link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-      "tg_link": "tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
-    },
-    {
-      "server": "lark.sorrelbay.xyz",
-      "port": "443",
-      "secret": "eecaf069ca63b45ad53e55bb6d55b45b566f7a6f6e2e7275",
-      "https_link": "https://t.me/proxy?server=lark.sorrelbay.xyz&port=443&secret=eecaf069ca63b45ad53e55bb6d55b45b566f7a6f6e2e7275",
-      "tg_link": "tg://proxy?server=lark.sorrelbay.xyz&port=443&secret=eecaf069ca63b45ad53e55bb6d55b45b566f7a6f6e2e7275"
-    },
-    {
-      "server": "reef.sorrelbay.xyz",
-      "port": "8443",
-      "secret": "eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275",
-      "https_link": "https://t.me/proxy?server=reef.sorrelbay.xyz&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275",
-      "tg_link": "tg://proxy?server=reef.sorrelbay.xyz&port=8443&secret=eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275"
     },
     {
       "server": "153.121.37.187",

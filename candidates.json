@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-16T23:31:01.347790+00:00",
-  "count": 29,
+  "updated": "2026-12-17T04:57:35.307696+00:00",
+  "count": 31,
   "proxies": [
+    {
+      "server": "lark.sorrelbay.xyz",
+      "port": "8443",
+      "secret": "ee4e2d628a4bc2358ba87e38c8d56f4c776f7a6f6e2e7275",
+      "https_link": "https://t.me/proxy?server=lark.sorrelbay.xyz&port=8443&secret=ee4e2d628a4bc2358ba87e38c8d56f4c776f7a6f6e2e7275",
+      "tg_link": "tg://proxy?server=lark.sorrelbay.xyz&port=8443&secret=ee4e2d628a4bc2358ba87e38c8d56f4c776f7a6f6e2e7275"
+    },
+    {
+      "server": "reef.sorrelbay.xyz",
+      "port": "443",
+      "secret": "ee4e2d628a4bc2358ba87e38c8d56f4c77617669746f2e7275",
+      "https_link": "https://t.me/proxy?server=reef.sorrelbay.xyz&port=443&secret=ee4e2d628a4bc2358ba87e38c8d56f4c77617669746f2e7275",
+      "tg_link": "tg://proxy?server=reef.sorrelbay.xyz&port=443&secret=ee4e2d628a4bc2358ba87e38c8d56f4c77617669746f2e7275"
+    },
     {
       "server": "hawthorn.paperteapot.com",
       "port": "8443",

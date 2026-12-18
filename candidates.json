@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-18T18:40:15.173025+00:00",
-  "count": 47,
+  "updated": "2026-12-18T22:39:11.703479+00:00",
+  "count": 48,
   "proxies": [
+    {
+      "server": "oakhaven.paperteapot.com",
+      "port": "443",
+      "secret": "ee526aa6277458ca6e1d686996ce56d2136f616b686176656e2e7061706572746561706f742e636f6d",
+      "https_link": "https://t.me/proxy?server=oakhaven.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b686176656e2e7061706572746561706f742e636f6d",
+      "tg_link": "tg://proxy?server=oakhaven.paperteapot.com&port=443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b686176656e2e7061706572746561706f742e636f6d"
+    },
+    {
+      "server": "bay.corvellane.com",
+      "port": "8443",
+      "secret": "ee526aa6277458ca6e1d686996ce56d2136261792e636f7276656c6c616e652e636f6d",
+      "https_link": "https://t.me/proxy?server=bay.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136261792e636f7276656c6c616e652e636f6d",
+      "tg_link": "tg://proxy?server=bay.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136261792e636f7276656c6c616e652e636f6d"
+    },
+    {
+      "server": "connect.lero.one",
+      "port": "443",
+      "secret": "ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
+      "https_link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
+      "tg_link": "tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
+    },
     {
       "server": "oakbrook.paperteapot.com",
       "port": "443",
@@ -15,13 +36,6 @@
       "secret": "ee526aa6277458ca6e1d686996ce56d2136f616b2e636f7276656c6c616e652e636f6d",
       "https_link": "https://t.me/proxy?server=oak.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b2e636f7276656c6c616e652e636f6d",
       "tg_link": "tg://proxy?server=oak.corvellane.com&port=8443&secret=ee526aa6277458ca6e1d686996ce56d2136f616b2e636f7276656c6c616e652e636f6d"
-    },
-    {
-      "server": "connect.lero.one",
-      "port": "443",
-      "secret": "ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
-      "https_link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
-      "tg_link": "tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
     },
     {
       "server": "ash.corvellane.com",
@@ -127,13 +141,6 @@
       "secret": "ee065f62c0af4d52a67f9ba6973d57b8d877617465726c696c792e7061706572746561706f742e636f6d",
       "https_link": "https://t.me/proxy?server=waterlily.paperteapot.com&port=8443&secret=ee065f62c0af4d52a67f9ba6973d57b8d877617465726c696c792e7061706572746561706f742e636f6d",
       "tg_link": "tg://proxy?server=waterlily.paperteapot.com&port=8443&secret=ee065f62c0af4d52a67f9ba6973d57b8d877617465726c696c792e7061706572746561706f742e636f6d"
-    },
-    {
-      "server": "valenki.kemerovo.online",
-      "port": "443",
-      "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-      "https_link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-      "tg_link": "tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
     },
     {
       "server": "148.230.71.12",

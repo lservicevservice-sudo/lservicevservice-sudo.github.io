@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-27T17:51:30.267029+00:00",
-  "count": 22,
+  "updated": "2026-12-27T21:56:25.704585+00:00",
+  "count": 25,
   "proxies": [
+    {
+      "server": "roast.clovermug.com",
+      "port": "8443",
+      "secret": "eecce7d7fd1eccb163b0921eb105e4a93d70696e652e636f7276656c6c616e652e636f6d",
+      "https_link": "https://t.me/proxy?server=roast.clovermug.com&port=8443&secret=eecce7d7fd1eccb163b0921eb105e4a93d70696e652e636f7276656c6c616e652e636f6d",
+      "tg_link": "tg://proxy?server=roast.clovermug.com&port=8443&secret=eecce7d7fd1eccb163b0921eb105e4a93d70696e652e636f7276656c6c616e652e636f6d"
+    },
+    {
+      "server": "pots.hazelcrock.com",
+      "port": "8443",
+      "secret": "eecce7d7fd1eccb163b0921eb105e4a93d6f616b2e636f7276656c6c616e652e636f6d",
+      "https_link": "https://t.me/proxy?server=pots.hazelcrock.com&port=8443&secret=eecce7d7fd1eccb163b0921eb105e4a93d6f616b2e636f7276656c6c616e652e636f6d",
+      "tg_link": "tg://proxy?server=pots.hazelcrock.com&port=8443&secret=eecce7d7fd1eccb163b0921eb105e4a93d6f616b2e636f7276656c6c616e652e636f6d"
+    },
+    {
+      "server": "rabotaetwork.lol",
+      "port": "443",
+      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "https_link": "https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "tg_link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c"
+    },
+    {
+      "server": "catalog.tamarwood.com",
+      "port": "8443",
+      "secret": "eeb7267416dea98840999b94c84cff07cc616c646572706174682e6272656e6b746563682e636f6d",
+      "https_link": "https://t.me/proxy?server=catalog.tamarwood.com&port=8443&secret=eeb7267416dea98840999b94c84cff07cc616c646572706174682e6272656e6b746563682e636f6d",
+      "tg_link": "tg://proxy?server=catalog.tamarwood.com&port=8443&secret=eeb7267416dea98840999b94c84cff07cc616c646572706174682e6272656e6b746563682e636f6d"
+    },
+    {
+      "server": "menu.cedarbakes.com",
+      "port": "8443",
+      "secret": "eeb7267416dea98840999b94c84cff07cc6f616b2e74617276656e6c6f6769632e636f6d",
+      "https_link": "https://t.me/proxy?server=menu.cedarbakes.com&port=8443&secret=eeb7267416dea98840999b94c84cff07cc6f616b2e74617276656e6c6f6769632e636f6d",
+      "tg_link": "tg://proxy?server=menu.cedarbakes.com&port=8443&secret=eeb7267416dea98840999b94c84cff07cc6f616b2e74617276656e6c6f6769632e636f6d"
+    },
     {
       "server": "REDFLAG.yaZAEBALSYAdelatproxy.com",
       "port": "443",
@@ -141,20 +176,6 @@
       "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
       "https_link": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
       "tg_link": "tg://proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
-    },
-    {
-      "server": "buns.lanternloaf.com",
-      "port": "8443",
-      "secret": "eeed47998307d0b3589b768b4ffe92dbe16865617468706174682e646f726e61766f6c742e636f6d",
-      "https_link": "https://t.me/proxy?server=buns.lanternloaf.com&port=8443&secret=eeed47998307d0b3589b768b4ffe92dbe16865617468706174682e646f726e61766f6c742e636f6d",
-      "tg_link": "tg://proxy?server=buns.lanternloaf.com&port=8443&secret=eeed47998307d0b3589b768b4ffe92dbe16865617468706174682e646f726e61766f6c742e636f6d"
-    },
-    {
-      "server": "jams.quincebarn.com",
-      "port": "8443",
-      "secret": "eeed47998307d0b3589b768b4ffe92dbe172697665722e6b657374726f627974652e636f6d",
-      "https_link": "https://t.me/proxy?server=jams.quincebarn.com&port=8443&secret=eeed47998307d0b3589b768b4ffe92dbe172697665722e6b657374726f627974652e636f6d",
-      "tg_link": "tg://proxy?server=jams.quincebarn.com&port=8443&secret=eeed47998307d0b3589b768b4ffe92dbe172697665722e6b657374726f627974652e636f6d"
     }
   ]
 }

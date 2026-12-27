@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-26T23:30:19.318852+00:00",
+  "updated": "2026-12-27T04:44:19.584688+00:00",
   "count": 40,
   "proxies": [
+    {
+      "server": "antenna-mzt.live",
+      "port": "443",
+      "secret": "eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665",
+      "https_link": "https://t.me/proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665",
+      "tg_link": "tg://proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
+    },
     {
       "server": "bakes.brambleoven.com",
       "port": "8443",
@@ -134,13 +141,6 @@
       "secret": "ee0db996d8845dc90aa36ac51212b3bace6f616b2e74617276656e6c6f6769632e636f6d",
       "https_link": "https://t.me/proxy?server=cakes.cedarbakes.com&port=8443&secret=ee0db996d8845dc90aa36ac51212b3bace6f616b2e74617276656e6c6f6769632e636f6d",
       "tg_link": "tg://proxy?server=cakes.cedarbakes.com&port=8443&secret=ee0db996d8845dc90aa36ac51212b3bace6f616b2e74617276656e6c6f6769632e636f6d"
-    },
-    {
-      "server": "antenna-mzt.live",
-      "port": "443",
-      "secret": "eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665",
-      "https_link": "https://t.me/proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665",
-      "tg_link": "tg://proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
     },
     {
       "server": "www.tgda.best",

@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-30T08:20:42.804840+00:00",
-  "count": 41,
+  "updated": "2026-12-30T17:03:18.978224+00:00",
+  "count": 49,
   "proxies": [
+    {
+      "server": "REDFLAG.yaZAEBALSYAdelatproxy.co.uk",
+      "port": "443",
+      "secret": "ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
+      "https_link": "https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
+      "tg_link": "tg://proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
+    },
     {
       "server": "REDFLAG.yaZAEBALSYAdelatproxy.com",
       "port": "443",
@@ -10,11 +17,116 @@
       "tg_link": "tg://proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
     },
     {
-      "server": "REDFLAG.yaZAEBALSYAdelatproxy.uk",
+      "server": "nemax.streambaza.store",
       "port": "443",
-      "secret": "ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
-      "https_link": "https://t.me/proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
-      "tg_link": "tg://proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
+      "secret": "ee09c69df396918fa5aab07ca9022f21966e656d61782e73747265616d62617a612e73746f7265",
+      "https_link": "https://t.me/proxy?server=nemax.streambaza.store&port=443&secret=ee09c69df396918fa5aab07ca9022f21966e656d61782e73747265616d62617a612e73746f7265",
+      "tg_link": "tg://proxy?server=nemax.streambaza.store&port=443&secret=ee09c69df396918fa5aab07ca9022f21966e656d61782e73747265616d62617a612e73746f7265"
+    },
+    {
+      "server": "kitchen.thymeladle.com",
+      "port": "8443",
+      "secret": "eedabf81df9b4d5796a2c6970bbfd8eb2861736862726f6f6b2e7061706572746561706f742e636f6d",
+      "https_link": "https://t.me/proxy?server=kitchen.thymeladle.com&port=8443&secret=eedabf81df9b4d5796a2c6970bbfd8eb2861736862726f6f6b2e7061706572746561706f742e636f6d",
+      "tg_link": "tg://proxy?server=kitchen.thymeladle.com&port=8443&secret=eedabf81df9b4d5796a2c6970bbfd8eb2861736862726f6f6b2e7061706572746561706f742e636f6d"
+    },
+    {
+      "server": "pies.brambleoven.com",
+      "port": "8443",
+      "secret": "eedabf81df9b4d5796a2c6970bbfd8eb2870696e6572696467652e7061706572746561706f742e636f6d",
+      "https_link": "https://t.me/proxy?server=pies.brambleoven.com&port=8443&secret=eedabf81df9b4d5796a2c6970bbfd8eb2870696e6572696467652e7061706572746561706f742e636f6d",
+      "tg_link": "tg://proxy?server=pies.brambleoven.com&port=8443&secret=eedabf81df9b4d5796a2c6970bbfd8eb2870696e6572696467652e7061706572746561706f742e636f6d"
+    },
+    {
+      "server": "novii-god.subaru-volga.com",
+      "port": "443",
+      "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "https_link": "https://t.me/proxy?server=novii-god.subaru-volga.com&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "tg_link": "tg://proxy?server=novii-god.subaru-volga.com&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65"
+    },
+    {
+      "server": "bogatyr.kemerovo.online",
+      "port": "443",
+      "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "https_link": "https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "tg_link": "tg://proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65"
+    },
+    {
+      "server": "broth.thymeladle.com",
+      "port": "8443",
+      "secret": "eeab1b6294d0155872bb0273cd0f1d96ec61736862726f6f6b2e7061706572746561706f742e636f6d",
+      "https_link": "https://t.me/proxy?server=broth.thymeladle.com&port=8443&secret=eeab1b6294d0155872bb0273cd0f1d96ec61736862726f6f6b2e7061706572746561706f742e636f6d",
+      "tg_link": "tg://proxy?server=broth.thymeladle.com&port=8443&secret=eeab1b6294d0155872bb0273cd0f1d96ec61736862726f6f6b2e7061706572746561706f742e636f6d"
+    },
+    {
+      "server": "bakes.brambleoven.com",
+      "port": "8443",
+      "secret": "eeab1b6294d0155872bb0273cd0f1d96ec70696e6572696467652e7061706572746561706f742e636f6d",
+      "https_link": "https://t.me/proxy?server=bakes.brambleoven.com&port=8443&secret=eeab1b6294d0155872bb0273cd0f1d96ec70696e6572696467652e7061706572746561706f742e636f6d",
+      "tg_link": "tg://proxy?server=bakes.brambleoven.com&port=8443&secret=eeab1b6294d0155872bb0273cd0f1d96ec70696e6572696467652e7061706572746561706f742e636f6d"
+    },
+    {
+      "server": "edge.turboass.live",
+      "port": "443",
+      "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
+      "https_link": "https://t.me/proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
+      "tg_link": "tg://proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665"
+    },
+    {
+      "server": "soups.thymeladle.com",
+      "port": "8443",
+      "secret": "ee4fd09e4fe5db7d6963ad49d8ce71404661736862726f6f6b2e7061706572746561706f742e636f6d",
+      "https_link": "https://t.me/proxy?server=soups.thymeladle.com&port=8443&secret=ee4fd09e4fe5db7d6963ad49d8ce71404661736862726f6f6b2e7061706572746561706f742e636f6d",
+      "tg_link": "tg://proxy?server=soups.thymeladle.com&port=8443&secret=ee4fd09e4fe5db7d6963ad49d8ce71404661736862726f6f6b2e7061706572746561706f742e636f6d"
+    },
+    {
+      "server": "hearth.brambleoven.com",
+      "port": "8443",
+      "secret": "ee4fd09e4fe5db7d6963ad49d8ce71404670696e6572696467652e7061706572746561706f742e636f6d",
+      "https_link": "https://t.me/proxy?server=hearth.brambleoven.com&port=8443&secret=ee4fd09e4fe5db7d6963ad49d8ce71404670696e6572696467652e7061706572746561706f742e636f6d",
+      "tg_link": "tg://proxy?server=hearth.brambleoven.com&port=8443&secret=ee4fd09e4fe5db7d6963ad49d8ce71404670696e6572696467652e7061706572746561706f742e636f6d"
+    },
+    {
+      "server": "chak-chak.kemerovo.online",
+      "port": "443",
+      "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "https_link": "https://t.me/proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "tg_link": "tg://proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65"
+    },
+    {
+      "server": "kitty.murka.fun",
+      "port": "443",
+      "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "https_link": "https://t.me/proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "tg_link": "tg://proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
+    },
+    {
+      "server": "tables.tamarwood.com",
+      "port": "8443",
+      "secret": "eea38ab189bc34d046a3366d6944009987616c646572706174682e6272656e6b746563682e636f6d",
+      "https_link": "https://t.me/proxy?server=tables.tamarwood.com&port=8443&secret=eea38ab189bc34d046a3366d6944009987616c646572706174682e6272656e6b746563682e636f6d",
+      "tg_link": "tg://proxy?server=tables.tamarwood.com&port=8443&secret=eea38ab189bc34d046a3366d6944009987616c646572706174682e6272656e6b746563682e636f6d"
+    },
+    {
+      "server": "orders.cedarbakes.com",
+      "port": "8443",
+      "secret": "eea38ab189bc34d046a3366d69440099876f616b2e74617276656e6c6f6769632e636f6d",
+      "https_link": "https://t.me/proxy?server=orders.cedarbakes.com&port=8443&secret=eea38ab189bc34d046a3366d69440099876f616b2e74617276656e6c6f6769632e636f6d",
+      "tg_link": "tg://proxy?server=orders.cedarbakes.com&port=8443&secret=eea38ab189bc34d046a3366d69440099876f616b2e74617276656e6c6f6769632e636f6d"
+    },
+    {
+      "server": "redFlAg.yAzaeBAlsYadeLATPrOxy.com",
+      "port": "443",
+      "secret": "ee69e899d89ec68e220ca177557322b27f724564666c61672e59615a616562614c53794164454c417450526f78792e4363",
+      "https_link": "https://t.me/proxy?server=redFlAg.yAzaeBAlsYadeLATPrOxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564666c61672e59615a616562614c53794164454c417450526f78792e4363",
+      "tg_link": "tg://proxy?server=redFlAg.yAzaeBAlsYadeLATPrOxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564666c61672e59615a616562614c53794164454c417450526f78792e4363"
+    },
+    {
+      "server": "reDFLAg.yaZaEbaLSYaDElatPRoxy.uk",
+      "port": "443",
+      "secret": "ee69e899d89ec68e220ca177557322b27f724564666c61672e59615a616562614c53794164454c417450526f78792e4363",
+      "https_link": "https://t.me/proxy?server=reDFLAg.yaZaEbaLSYaDElatPRoxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564666c61672e59615a616562614c53794164454c417450526f78792e4363",
+      "tg_link": "tg://proxy?server=reDFLAg.yaZaEbaLSYaDElatPRoxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564666c61672e59615a616562614c53794164454c417450526f78792e4363"
     },
     {
       "server": "cakes.cedarbakes.com",
@@ -59,13 +171,6 @@
       "tg_link": "tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
     },
     {
-      "server": "bogatyr.kemerovo.online",
-      "port": "443",
-      "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-      "https_link": "https://t.me/proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-      "tg_link": "tg://proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65"
-    },
-    {
       "server": "hearth.brambleoven.com",
       "port": "8443",
       "secret": "ee7c46d921d01681ad4ad53eb11547dd3770696e6572696467652e7061706572746561706f742e636f6d",
@@ -80,18 +185,18 @@
       "tg_link": "tg://proxy?server=broth.thymeladle.com&port=8443&secret=ee7c46d921d01681ad4ad53eb11547dd3761736862726f6f6b2e7061706572746561706f742e636f6d"
     },
     {
-      "server": "REDFLag.yazaebaLsyadelatprOXY.CoM",
+      "server": "reDFlaG.YazaeBaLsYadeLaTprOxy.CoM",
       "port": "443",
-      "secret": "ee69e899d89ec68e220ca177557322b27f724544464c61672e79615a614562614c53596144454c615450726f58792e6343",
-      "https_link": "https://t.me/proxy?server=REDFLag.yazaebaLsyadelatprOXY.CoM&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544464c61672e79615a614562614c53596144454c615450726f58792e6343",
-      "tg_link": "tg://proxy?server=REDFLag.yazaebaLsyadelatprOXY.CoM&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544464c61672e79615a614562614c53596144454c615450726f58792e6343"
+      "secret": "ee69e899d89ec68e220ca177557322b27f724564464c61672e59417a416542414c73796164456c617450524f78792e6343",
+      "https_link": "https://t.me/proxy?server=reDFlaG.YazaeBaLsYadeLaTprOxy.CoM&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564464c61672e59417a416542414c73796164456c617450524f78792e6343",
+      "tg_link": "tg://proxy?server=reDFlaG.YazaeBaLsYadeLaTprOxy.CoM&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564464c61672e59417a416542414c73796164456c617450524f78792e6343"
     },
     {
-      "server": "rEdflAg.YAzAEbalSYADElATProxy.co.uk",
+      "server": "redFLaG.yaZAEBALSYaDelAtpRoxy.CO.Uk",
       "port": "443",
-      "secret": "ee69e899d89ec68e220ca177557322b27f724544464c61672e79615a614562614c53596144454c615450726f58792e6343",
-      "https_link": "https://t.me/proxy?server=rEdflAg.YAzAEbalSYADElATProxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544464c61672e79615a614562614c53596144454c615450726f58792e6343",
-      "tg_link": "tg://proxy?server=rEdflAg.YAzAEbalSYADElATProxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544464c61672e79615a614562614c53596144454c615450726f58792e6343"
+      "secret": "ee69e899d89ec68e220ca177557322b27f724564464c61672e59417a416542414c73796164456c617450524f78792e6343",
+      "https_link": "https://t.me/proxy?server=redFLaG.yaZAEBALSYaDelAtpRoxy.CO.Uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564464c61672e59417a416542414c73796164456c617450524f78792e6343",
+      "tg_link": "tg://proxy?server=redFLaG.yaZAEBALSYaDelAtpRoxy.CO.Uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564464c61672e59417a416542414c73796164456c617450524f78792e6343"
     },
     {
       "server": "vseti.lol",
@@ -115,165 +220,116 @@
       "tg_link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c"
     },
     {
-      "server": "ReDflAG.YAZaEBalSyadelaTProXy.coM",
+      "server": "201.8.71.221",
       "port": "443",
-      "secret": "ee69e899d89ec68e220ca177557322b27f724544464c61472e79415a414542416c53596164456c617470526f78792e4343",
-      "https_link": "https://t.me/proxy?server=ReDflAG.YAZaEBalSyadelaTProXy.coM&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544464c61472e79415a414542416c53596164456c617470526f78792e4343",
-      "tg_link": "tg://proxy?server=ReDflAG.YAZaEBalSyadelaTProXy.coM&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544464c61472e79415a414542416c53596164456c617470526f78792e4343"
+      "secret": "dd045adfaa278192dc39f8782b9fa17dd5",
+      "https_link": "https://t.me/proxy?server=201.8.71.221&port=443&secret=dd045adfaa278192dc39f8782b9fa17dd5",
+      "tg_link": "tg://proxy?server=201.8.71.221&port=443&secret=dd045adfaa278192dc39f8782b9fa17dd5"
     },
     {
-      "server": "rEDfLaG.YAZAEBaLSyadelaTpROxy.CO.UK",
-      "port": "443",
-      "secret": "ee69e899d89ec68e220ca177557322b27f724544464c61472e79415a414542416c53596164456c617470526f78792e4343",
-      "https_link": "https://t.me/proxy?server=rEDfLaG.YAZAEBaLSyadelaTpROxy.CO.UK&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544464c61472e79415a414542416c53596164456c617470526f78792e4343",
-      "tg_link": "tg://proxy?server=rEDfLaG.YAZAEBaLSyadelaTpROxy.CO.UK&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544464c61472e79415a414542416c53596164456c617470526f78792e4343"
-    },
-    {
-      "server": "crust.lanternloaf.com",
-      "port": "8443",
-      "secret": "ee39ef9f1910d5dae517d66947ecb76a626865617468706174682e646f726e61766f6c742e636f6d",
-      "https_link": "https://t.me/proxy?server=crust.lanternloaf.com&port=8443&secret=ee39ef9f1910d5dae517d66947ecb76a626865617468706174682e646f726e61766f6c742e636f6d",
-      "tg_link": "tg://proxy?server=crust.lanternloaf.com&port=8443&secret=ee39ef9f1910d5dae517d66947ecb76a626865617468706174682e646f726e61766f6c742e636f6d"
-    },
-    {
-      "server": "orchard.quincebarn.com",
-      "port": "8443",
-      "secret": "ee39ef9f1910d5dae517d66947ecb76a6272697665722e6b657374726f627974652e636f6d",
-      "https_link": "https://t.me/proxy?server=orchard.quincebarn.com&port=8443&secret=ee39ef9f1910d5dae517d66947ecb76a6272697665722e6b657374726f627974652e636f6d",
-      "tg_link": "tg://proxy?server=orchard.quincebarn.com&port=8443&secret=ee39ef9f1910d5dae517d66947ecb76a6272697665722e6b657374726f627974652e636f6d"
-    },
-    {
-      "server": "quincebarn.com",
-      "port": "8443",
-      "secret": "eee5d6a5ac959dec25669d4c3b4e630f9672697665722e6b657374726f627974652e636f6d",
-      "https_link": "https://t.me/proxy?server=quincebarn.com&port=8443&secret=eee5d6a5ac959dec25669d4c3b4e630f9672697665722e6b657374726f627974652e636f6d",
-      "tg_link": "tg://proxy?server=quincebarn.com&port=8443&secret=eee5d6a5ac959dec25669d4c3b4e630f9672697665722e6b657374726f627974652e636f6d"
-    },
-    {
-      "server": "lanternloaf.com",
-      "port": "8443",
-      "secret": "eee5d6a5ac959dec25669d4c3b4e630f966865617468706174682e646f726e61766f6c742e636f6d",
-      "https_link": "https://t.me/proxy?server=lanternloaf.com&port=8443&secret=eee5d6a5ac959dec25669d4c3b4e630f966865617468706174682e646f726e61766f6c742e636f6d",
-      "tg_link": "tg://proxy?server=lanternloaf.com&port=8443&secret=eee5d6a5ac959dec25669d4c3b4e630f966865617468706174682e646f726e61766f6c742e636f6d"
-    },
-    {
-      "server": "www.tgda.best",
-      "port": "443",
-      "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
-      "https_link": "https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
-      "tg_link": "tg://proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
-    },
-    {
-      "server": "www.zone51.website",
-      "port": "443",
-      "secret": "ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
-      "https_link": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
-      "tg_link": "tg://proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465"
-    },
-    {
-      "server": "harvest.quincebarn.com",
-      "port": "8443",
-      "secret": "ee317652717e80e79de024ab72af5c7d9072697665722e6b657374726f627974652e636f6d",
-      "https_link": "https://t.me/proxy?server=harvest.quincebarn.com&port=8443&secret=ee317652717e80e79de024ab72af5c7d9072697665722e6b657374726f627974652e636f6d",
-      "tg_link": "tg://proxy?server=harvest.quincebarn.com&port=8443&secret=ee317652717e80e79de024ab72af5c7d9072697665722e6b657374726f627974652e636f6d"
-    },
-    {
-      "server": "buns.lanternloaf.com",
-      "port": "8443",
-      "secret": "ee317652717e80e79de024ab72af5c7d906865617468706174682e646f726e61766f6c742e636f6d",
-      "https_link": "https://t.me/proxy?server=buns.lanternloaf.com&port=8443&secret=ee317652717e80e79de024ab72af5c7d906865617468706174682e646f726e61766f6c742e636f6d",
-      "tg_link": "tg://proxy?server=buns.lanternloaf.com&port=8443&secret=ee317652717e80e79de024ab72af5c7d906865617468706174682e646f726e61766f6c742e636f6d"
-    },
-    {
-      "server": "rEDFLaG.YAZaeBaLsYADelAtPROxy.COm",
-      "port": "443",
-      "secret": "ee69e899d89ec68e220ca177557322b27f724544666c41672e79617a616542616c73794164456c617470724f78792e6343",
-      "https_link": "https://t.me/proxy?server=rEDFLaG.YAZaeBaLsYADelAtPROxy.COm&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544666c41672e79617a616542616c73794164456c617470724f78792e6343",
-      "tg_link": "tg://proxy?server=rEDFLaG.YAZaeBaLsYADelAtPROxy.COm&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544666c41672e79617a616542616c73794164456c617470724f78792e6343"
-    },
-    {
-      "server": "REDfLag.yAzAebalsyAdELatprOxy.CO.Uk",
-      "port": "443",
-      "secret": "ee69e899d89ec68e220ca177557322b27f724544666c41672e79617a616542616c73794164456c617470724f78792e6343",
-      "https_link": "https://t.me/proxy?server=REDfLag.yAzAebalsyAdELatprOxy.CO.Uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544666c41672e79617a616542616c73794164456c617470724f78792e6343",
-      "tg_link": "tg://proxy?server=REDfLag.yAzAebalsyAdELatprOxy.CO.Uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724544666c41672e79617a616542616c73794164456c617470724f78792e6343"
-    },
-    {
-      "server": "37.202.226.179",
-      "port": "2053",
-      "secret": "eee047aca8ee01f8dfea1af6c567795b3f7777772e6265796f6e64746865626f72646572732e6972",
-      "https_link": "https://t.me/proxy?server=37.202.226.179&port=2053&secret=eee047aca8ee01f8dfea1af6c567795b3f7777772e6265796f6e64746865626f72646572732e6972",
-      "tg_link": "tg://proxy?server=37.202.226.179&port=2053&secret=eee047aca8ee01f8dfea1af6c567795b3f7777772e6265796f6e64746865626f72646572732e6972"
-    },
-    {
-      "server": "138.199.197.42",
-      "port": "8443",
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "https_link": "https://t.me/proxy?server=138.199.197.42&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-      "tg_link": "tg://proxy?server=138.199.197.42&port=8443&secret=dd104462821249bd7ac519130220c25d09"
-    },
-    {
-      "server": "143.14.59.170",
-      "port": "443",
-      "secret": "ee315c9fab67820080a9fc5cb2fd8873b87777772e7370656564746573742e6e6574",
-      "https_link": "https://t.me/proxy?server=143.14.59.170&port=443&secret=ee315c9fab67820080a9fc5cb2fd8873b87777772e7370656564746573742e6e6574",
-      "tg_link": "tg://proxy?server=143.14.59.170&port=443&secret=ee315c9fab67820080a9fc5cb2fd8873b87777772e7370656564746573742e6e6574"
-    },
-    {
-      "server": "176.117.107.6",
-      "port": "443",
-      "secret": "ee40f9bc89e06f43e49648e33c42b44d09707970692e6f7267",
-      "https_link": "https://t.me/proxy?server=176.117.107.6&port=443&secret=ee40f9bc89e06f43e49648e33c42b44d09707970692e6f7267",
-      "tg_link": "tg://proxy?server=176.117.107.6&port=443&secret=ee40f9bc89e06f43e49648e33c42b44d09707970692e6f7267"
-    },
-    {
-      "server": "138.199.216.233",
-      "port": "8443",
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "https_link": "https://t.me/proxy?server=138.199.216.233&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-      "tg_link": "tg://proxy?server=138.199.216.233&port=8443&secret=dd104462821249bd7ac519130220c25d09"
-    },
-    {
-      "server": "176.117.107.241",
+      "server": "87.248.144.94",
       "port": "8880",
-      "secret": "ee3d842fa0fece0791e17b8b1846f2f0a26e3234312e7361666573656c6c65722e6972",
-      "https_link": "https://t.me/proxy?server=176.117.107.241&port=8880&secret=ee3d842fa0fece0791e17b8b1846f2f0a26e3234312e7361666573656c6c65722e6972",
-      "tg_link": "tg://proxy?server=176.117.107.241&port=8880&secret=ee3d842fa0fece0791e17b8b1846f2f0a26e3234312e7361666573656c6c65722e6972"
-    },
-    {
-      "server": "5.222.245.15",
-      "port": "8443",
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "https_link": "https://t.me/proxy?server=5.222.245.15&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-      "tg_link": "tg://proxy?server=5.222.245.15&port=8443&secret=dd104462821249bd7ac519130220c25d09"
-    },
-    {
-      "server": "5.222.253.19",
-      "port": "8443",
-      "secret": "dd104462821249bd7ac519130220c25d09",
-      "https_link": "https://t.me/proxy?server=5.222.253.19&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-      "tg_link": "tg://proxy?server=5.222.253.19&port=8443&secret=dd104462821249bd7ac519130220c25d09"
-    },
-    {
-      "server": "5.57.37.133",
-      "port": "9443",
-      "secret": "dd437456702e7b3b25ca7db1f851428d81",
-      "https_link": "https://t.me/proxy?server=5.57.37.133&port=9443&secret=dd437456702e7b3b25ca7db1f851428d81",
-      "tg_link": "tg://proxy?server=5.57.37.133&port=9443&secret=dd437456702e7b3b25ca7db1f851428d81"
-    },
-    {
-      "server": "62.60.184.118",
-      "port": "8880",
-      "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-      "https_link": "https://t.me/proxy?server=62.60.184.118&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-      "tg_link": "tg://proxy?server=62.60.184.118&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ"
-    },
-    {
-      "server": "62.60.223.50",
-      "port": "8080",
       "secret": "EERighJJvXrFGRMCIMJdCQ",
-      "https_link": "https://t.me/proxy?server=62.60.223.50&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
-      "tg_link": "tg://proxy?server=62.60.223.50&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+      "https_link": "https://t.me/proxy?server=87.248.144.94&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=87.248.144.94&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "85.133.219.219",
+      "port": "8443",
+      "secret": "EERighJJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=85.133.219.219&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=85.133.219.219&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "116.203.52.75",
+      "port": "443",
+      "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=116.203.52.75&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=116.203.52.75&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "116.203.56.24",
+      "port": "443",
+      "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=116.203.56.24&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=116.203.56.24&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "116.203.85.206",
+      "port": "8443",
+      "secret": "104462821249bd7ac519130220c8dd09",
+      "https_link": "https://t.me/proxy?server=116.203.85.206&port=8443&secret=104462821249bd7ac519130220c8dd09",
+      "tg_link": "tg://proxy?server=116.203.85.206&port=8443&secret=104462821249bd7ac519130220c8dd09"
+    },
+    {
+      "server": "213.207.241.22",
+      "port": "8443",
+      "secret": "EERighJJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=213.207.241.22&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=213.207.241.22&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "62.60.223.115",
+      "port": "8443",
+      "secret": "EERighJJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=62.60.223.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=62.60.223.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "85.133.219.145",
+      "port": "8443",
+      "secret": "EERighJJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=85.133.219.145&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=85.133.219.145&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "213.207.241.25",
+      "port": "7443",
+      "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "23.109.214.191",
+      "port": "29088",
+      "secret": "dd18c8e0049b0e89ca6f28c0da51498c67",
+      "https_link": "https://t.me/proxy?server=23.109.214.191&port=29088&secret=dd18c8e0049b0e89ca6f28c0da51498c67",
+      "tg_link": "tg://proxy?server=23.109.214.191&port=29088&secret=dd18c8e0049b0e89ca6f28c0da51498c67"
+    },
+    {
+      "server": "23.88.33.224",
+      "port": "2053",
+      "secret": "02492d32923664e023368d874673e385",
+      "https_link": "https://t.me/proxy?server=23.88.33.224&port=2053&secret=02492d32923664e023368d874673e385",
+      "tg_link": "tg://proxy?server=23.88.33.224&port=2053&secret=02492d32923664e023368d874673e385"
+    },
+    {
+      "server": "49.12.115.190",
+      "port": "2053",
+      "secret": "eeffa9d4bc526244391b5be02978f76b937777772e6170706c652e636f6d",
+      "https_link": "https://t.me/proxy?server=49.12.115.190&port=2053&secret=eeffa9d4bc526244391b5be02978f76b937777772e6170706c652e636f6d",
+      "tg_link": "tg://proxy?server=49.12.115.190&port=2053&secret=eeffa9d4bc526244391b5be02978f76b937777772e6170706c652e636f6d"
+    },
+    {
+      "server": "116.203.46.55",
+      "port": "443",
+      "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=116.203.46.55&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=116.203.46.55&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "85.133.196.180",
+      "port": "8443",
+      "secret": "EERighJJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=85.133.196.180&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=85.133.196.180&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    },
+    {
+      "server": "173.212.234.77",
+      "port": "443",
+      "secret": "ee0a6c9a2b88d0bf1b03801cef8acd91717777772e6d6963726f736f66742e636f6d",
+      "https_link": "https://t.me/proxy?server=173.212.234.77&port=443&secret=ee0a6c9a2b88d0bf1b03801cef8acd91717777772e6d6963726f736f66742e636f6d",
+      "tg_link": "tg://proxy?server=173.212.234.77&port=443&secret=ee0a6c9a2b88d0bf1b03801cef8acd91717777772e6d6963726f736f66742e636f6d"
     },
     {
       "server": "94.183.203.127",
@@ -283,11 +339,11 @@
       "tg_link": "tg://proxy?server=94.183.203.127&port=443&secret=8ab657a7dc20c566dec2da8c37fca122"
     },
     {
-      "server": "173.212.234.77",
-      "port": "443",
-      "secret": "ee0a6c9a2b88d0bf1b03801cef8acd91717777772e6d6963726f736f66742e636f6d",
-      "https_link": "https://t.me/proxy?server=173.212.234.77&port=443&secret=ee0a6c9a2b88d0bf1b03801cef8acd91717777772e6d6963726f736f66742e636f6d",
-      "tg_link": "tg://proxy?server=173.212.234.77&port=443&secret=ee0a6c9a2b88d0bf1b03801cef8acd91717777772e6d6963726f736f66742e636f6d"
+      "server": "85.133.219.116",
+      "port": "8443",
+      "secret": "EERighJJvXrFGRMCIMJdCQ",
+      "https_link": "https://t.me/proxy?server=85.133.219.116&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+      "tg_link": "tg://proxy?server=85.133.219.116&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
     }
   ]
 }
